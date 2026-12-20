@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b0820">
+<title>FOX NINJA — 10 Animation Styles</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <h1>10 <em>Fox</em> <span>animation styles</span></h1>
+    <p class="sub">Which game did you grow up with?</p>
+    <ol id="list"></ol>
+    <div class="tools">
+      <button id="tAuto" title="A">AUTO&nbsp;STYLE</button>
+      <button id="tMute" title="M">SOUND&nbsp;ON</button>
+      <button id="tPause" title="P">PAUSE</button>
+    </div>
+    <p class="keys">Space/↑ jump (x2) · X/→ dash · 1-9,0 style · P pause · M mute · A auto</p>
+  </aside>
+  <main class="stage">
+    <div id="screen" class="screen">
+      <canvas id="game"></canvas>
+      <div class="scan"></div>
+      <div class="chip" id="chip"></div>
+      <div class="ctrl">
+        <button id="bJump" aria-label="jump">JUMP</button>
+        <button id="bDash" aria-label="dash">DASH</button>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="js/styles.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
