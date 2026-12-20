@@ -1,3 +1,7 @@
-# 🦊 Fox Ninja — Android APK
-لعبة Fox Ninja (10 ستايلات) كتطبيق أندرويد حقيقي. تشتغل أوفلاين، شاشة كاملة، بدون إنترنت.
-البناء يتم تلقائيا في GitHub Actions (workflow: Build APK) والـ APK يظهر في Releases باسم FoxNinja.apk.
+# 🦊 Fox Ninja — Android APK (v2.0)
+لعبة جري أفقية (Landscape) بـ 10 ستايلات، فيزياء حقيقية (قفز متغير الارتفاع، سحق/تمدد، حطام يرتد، توقف عند الضربة)، ستايل Realistic افتراضي مع إضاءة وظلال وعمق وبرق ومطر، وشاشة دخول سينمائية.
+
+- قفز: اضغط الشاشة (اضغط أطول = قفزة أعلى) · قفزة ثانية في الهواء · Dash: سحب لليمين أو زر DASH
+- ☰ لتغيير الستايل · الأوفلاين بالكامل
+- البناء تلقائي في GitHub Actions (Build APK) → Releases → FoxNinja.apk
+- للنشر: `python deploy_th3lb.py`
